@@ -1,24 +1,11 @@
-# I build for impact, led by curiosity.
+# Austin Preston
 
-I’m Austin Preston, a builder in Ottawa studying computer science at Carleton University. Think forward deployed engineer with a founder’s drive.
+I like hard problems most when they end in working software. I came to computer science at Carleton after cognitive science, and I build in Ottawa.
 
-## Things I’ve built
+When I wanted an AI study tool to stay grounded in real course material, I built [ExamRaven](https://github.com/austinpreston/ExamRaven), a macOS app written in Rust. It runs a local model through Ollama, generates every flashcard and question from retrieved lecture, quiz and textbook evidence, shows the source, and keeps your files on your machine. I also turned discrete math into combat: [Ash’s Discrete Math Journey](https://github.com/austinpreston/ash-does-discrete-math) is a 3D adventure game with 117 questions across 6 gyms.
 
-**[ExamRaven](https://github.com/austinpreston/ExamRaven)**  
-An adaptive exam study app for macOS. It uses local AI to turn your own course materials into lessons, flashcards and practice exams.
+At [Aria Advisory](https://www.ariaadvisory.ca/), I’m building a claims and risk simulation platform for P&C insurers, working with actuaries to turn statistical models into reliable infrastructure. At [Baysly](https://www.baysly.com/), I’m close to the customer, helping e-commerce teams act on shopper behaviour.
 
-**[Ash’s Discrete Math Journey](https://github.com/austinpreston/ash-does-discrete-math)**  
-A 3D adventure game where every attack is a university-level discrete math question: 117 questions across 6 gyms.
+That mix is how I like to work: understand the problem firsthand, then build the system that solves it. I’m also drawn to physical AI, embodied intelligence and world models.
 
-## Now
-
-**Insurtech Product Architect Intern, [Aria Advisory](https://www.ariaadvisory.ca/)**  
-Building a claims and risk simulation platform for P&C insurers, and working with actuaries to turn statistical models into reliable infrastructure.
-
-**Customer Success Manager, [Baysly](https://www.baysly.com/)**  
-Showing e-commerce teams how to act on shopper behaviour.
-
-## Have a problem worth solving?
-
-[contact@austinpreston.si](mailto:contact@austinpreston.si)  
-[Website](http://austinpreston.si/) · [LinkedIn](https://www.linkedin.com/in/austintpreston) · [X](https://x.com/ap_austin)
+If that sounds like your kind of problem, I’d love to hear about it: [email](mailto:contact@austinpreston.si) · [LinkedIn](https://www.linkedin.com/in/austintpreston) · [X](https://x.com/ap_austin) · [website](http://austinpreston.si/)
