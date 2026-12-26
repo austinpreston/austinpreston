@@ -1,6 +1,6 @@
 # Austin Preston
 
-I like hard problems most when they end in working software. I came to computer science after transferring from cognitive science at CarletonU.
+I live for impact and in 2027 that means building software. I came to computer science after transferring from cognitive science at CarletonU.
 
 When I wanted an AI study tool to stay grounded in real course material without giving my professor's IP to tech companies, I built [ExamRaven](https://github.com/austinpreston/ExamRaven), a macOS app written in Rust. It runs a local model through Ollama, generates every flashcard and question from retrieved lecture, quiz and textbook evidence, shows the source, and keeps your files on your machine. After drilling hundreds of math questions and feeling annoyed I built a prodigy inspired game: [Ash’s Discrete Math Journey](https://github.com/austinpreston/ash-does-discrete-math). It's a 3D pokemon adventure game with 117 questions across 6 different discrete math topics including Combinatorics, Discrete Probability, Randomized Algorithms and more.
 
